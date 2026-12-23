@@ -1,0 +1,11 @@
+[gd_scene format=3 uid="uid://ccmlsua3eigx1"]
+
+[ext_resource type="Texture2D" uid="uid://57rmmni3n0lw" path="res://assets/sprites/player.png" id="1_o5qli"]
+
+[node name="Main" type="Node2D" unique_id=974922947]
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=1832155049]
+position = Vector2(300, 300)
+texture = ExtResource("1_o5qli")
+hframes = 12
+frame = 10
